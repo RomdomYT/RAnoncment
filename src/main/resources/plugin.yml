@@ -1,0 +1,5 @@
+main: com.ranoncment.RAnoncment
+version: 1.0.0-SNAPSHOT
+name: RAnoncment
+author: Romdom
+api-version: 1.18
